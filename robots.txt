@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://marcot3ssar1.github.io/theescapee/sitemap.xml
+
+
